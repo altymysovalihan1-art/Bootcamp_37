@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Home Alone",
+    "author": "Джон Хьюз",
+    "year": 1992
+  },
+  {
+    "title": "Avatar",
+    "author": "James Cameron",
+    "year": 2009
+  },
+  {
+    "title": "Аят",
+    "author": "азамат шаршенов",
+    "year": 2010
+  },
+  {
+    "title": "python",
+    "author": "Guido van Rossum",
+    "year": 1991
+  },
+  {
+    "title": "Windows",
+    "author": "Bill Gates",
+    "year": 1985
+  },
+  {
+    "title": "mi",
+    "author": "mi",
+    "year": 1990
+  }
+]
